@@ -1,0 +1,58 @@
+[tool.poetry]
+name = "stock-predictor"
+version = "0.1.0"
+description = "Stock direction and magnitude prediction system"
+authors = ["Your Name <your.email@example.com>"]
+readme = "README.md"
+packages = [{include = "predictor"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+pandas = "^2.1.0"
+numpy = "^1.24.0"
+scikit-learn = "^1.3.0"
+lightgbm = "^4.0.0"
+xgboost = "^2.0.0"
+pyarrow = "^14.0.0"
+duckdb = "^0.9.0"
+requests = "^2.31.0"
+beautifulsoup4 = "^4.12.0"
+transformers = "^4.35.0"
+torch = "^2.1.0"
+sentence-transformers = "^2.2.0"
+praw = "^7.7.0"
+tweepy = "^4.14.0"
+yfinance = "^0.2.18"
+python-dotenv = "^1.0.0"
+pytest = "^7.4.0"
+black = "^23.0.0"
+ruff = "^0.1.0"
+jupyter = "^1.0.0"
+plotly = "^5.17.0"
+seaborn = "^0.12.0"
+matplotlib = "^3.7.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest-cov = "^4.1.0"
+black = "^23.0.0"
+ruff = "^0.1.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 88
+target-version = ['py311']
+
+[tool.ruff]
+target-version = "py311"
+line-length = 88
+select = ["E", "F", "W", "C90", "I", "N", "UP", "YTT", "S", "BLE", "FBT", "B", "A", "COM", "C4", "DTZ", "T10", "DJ", "EM", "EXE", "FA", "ISC", "ICN", "G", "INP", "PIE", "T20", "PYI", "PT", "Q", "RSE", "RET", "SLF", "SLOT", "SIM", "TID", "TCH", "INT", "ARG", "PTH", "TD", "FIX", "ERA", "PD", "PGH", "PL", "TRY", "FLY", "NPY", "AIR", "PERF", "FURB", "LOG", "RUF"]
+ignore = ["S101", "PLR0913", "PLR0912", "PLR2004"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]

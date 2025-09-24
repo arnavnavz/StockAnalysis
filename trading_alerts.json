@@ -1,0 +1,2539 @@
+[
+  {
+    "timestamp": "2025-09-23T16:05:42.681791",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:05:42.732526",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:05:42.828047",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:05:42.875842",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:05:42.920736",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:05:43.023176",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:06:13.086806",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:06:13.139962",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:06:13.244149",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:06:13.298465",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:06:13.349705",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:06:13.499279",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:06:43.576427",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:06:43.661037",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:06:43.780211",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:06:43.905130",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:06:43.972536",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:06:44.098961",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:04.479206",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:04.540849",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:04.656733",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:04.714967",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:04.782756",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:04.893264",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:14.140593",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:14.163543",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:14.204843",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:14.233188",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:14.253119",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:14.293651",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:35.133750",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:35.492704",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:35.817642",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:35.987230",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:36.174372",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:36.493182",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:44.323885",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:44.354215",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:44.395742",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:44.416744",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:44.436843",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:07:44.480035",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:02.087235",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:02.201053",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:02.398829",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:02.594491",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:02.737708",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:03.038054",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:06.734895",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:06.911794",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:07.180294",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:07.357753",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:07.537777",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:07.863999",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:14.500909",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:14.524991",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:14.578098",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:14.614295",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:14.654796",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:14.704831",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:33.177769",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:33.277877",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:33.475097",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:33.557234",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:33.721733",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:34.015268",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:37.934604",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:37.987148",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:38.115208",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:38.210195",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:38.268162",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:38.409383",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:44.747995",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:44.770865",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:44.816226",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:44.845281",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:44.874182",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:08:44.925108",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:04.075560",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:04.136373",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:04.260781",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:04.312197",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:04.375909",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:04.570804",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:08.478913",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:08.574949",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:08.703499",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:08.758625",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:08.811817",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:08.922762",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:14.968141",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:14.988992",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:15.030904",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:15.051143",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:15.073515",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:15.122912",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:34.660653",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:34.758709",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:34.900996",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:35.052159",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:35.123225",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:35.267744",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:38.991564",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:39.043245",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:39.149188",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:39.208758",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:39.285307",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:39.432280",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:45.694605",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:45.915993",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:46.887077",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:48.171141",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:49.591477",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:09:51.336092",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:05.344063",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:05.411076",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:05.540598",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:05.605345",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:05.666189",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:05.784062",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:09.528828",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:09.585684",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:09.721692",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:09.780722",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:09.836296",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:09.949728",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:21.415529",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:21.478103",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:21.584241",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:21.645926",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:21.699265",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:21.822205",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:35.870076",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:35.941014",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:36.056943",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:36.108115",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:36.174196",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:36.295556",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:40.040003",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:40.106944",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:40.232691",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:40.291911",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:40.385311",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:40.490823",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:51.891343",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:51.942404",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:52.056867",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:52.114486",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:52.166422",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:52.275201",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:55.648800",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:55.700752",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:55.821753",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:55.883151",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:55.943196",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:10:56.060420",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:06.364587",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:06.449177",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:06.594571",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:06.649232",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:06.723224",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:06.836808",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:10.560244",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:10.626714",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:10.760022",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:10.809537",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:10.863786",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:10.985353",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:22.358246",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:22.424010",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:22.556797",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:22.623081",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:22.692069",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:22.841020",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:26.140767",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:26.193916",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:26.297432",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:26.369317",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:26.431413",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:26.556937",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:36.937250",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:36.994720",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:37.133683",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:37.185499",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:37.244514",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:37.354902",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:41.051086",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:41.103832",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:41.219931",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:41.272791",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:41.363698",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:41.471203",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:52.928362",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:53.001258",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:53.172023",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:53.220625",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:53.279533",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:53.423571",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:56.683520",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:56.752552",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:56.888161",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:56.952137",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:57.023561",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:11:57.167266",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:07.434639",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:07.494568",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:07.617128",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:07.691809",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:07.746258",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:07.869222",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:11.532371",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:11.607220",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:11.733831",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:11.811378",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:11.865852",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:11.982236",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:23.482431",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:23.537569",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:23.654419",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:23.706911",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:23.758436",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:23.863359",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:27.243297",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:27.319050",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:27.426209",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:27.517763",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:27.588849",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:27.707685",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:37.938747",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:37.990184",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:38.105789",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:38.157865",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:38.215015",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:38.345700",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:42.070930",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:42.153351",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:42.308418",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:42.408667",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:42.563901",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:42.706214",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:53.963885",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:54.008551",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:54.098235",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:54.148173",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:54.211764",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:54.325611",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:57.780143",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:57.844865",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:57.961691",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:58.026363",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:58.116881",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:12:58.240983",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:13:46.094533",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:13:46.200297",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:13:46.361504",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:13:46.423151",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:13:46.500800",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:13:46.647527",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:13:50.639521",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:13:53.703163",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:13:53.843405",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:13:53.925499",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:13:53.992768",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:13:54.095927",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:27.157945",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:27.233895",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:27.352314",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:27.416371",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:27.472289",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:27.591474",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:31.056933",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:31.111593",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:31.220507",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:31.269769",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:31.345513",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:31.493099",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:42.446476",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:42.521717",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:42.679543",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:42.746562",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:42.828238",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:42.974136",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:48.114945",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:48.248554",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:48.536793",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:48.720109",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:48.885382",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:49.160924",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:58.353404",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:58.420579",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:58.526733",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.76 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:58.562265",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:58.595235",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:14:58.658423",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:02.981957",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:03.042460",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:03.193796",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:03.247697",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:03.304288",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:03.419401",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:13.906118",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:14.002036",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:14.283938",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:14.387921",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:14.492237",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:14.678958",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:29.036981",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:29.111630",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:29.234005",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:29.302111",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:29.381492",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:29.671299",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:41.176445",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:41.305028",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:41.673057",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:41.764817",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:41.829012",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:41.955365",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:45.003334",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:45.063936",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:46.116077",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:46.187967",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:46.262991",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:46.382491",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:56.901912",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:56.966200",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:57.126958",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:57.186562",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:57.265364",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:15:57.389952",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:02.962648",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:03.056520",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:03.219907",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:03.269776",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:03.345635",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:03.484481",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:16.719812",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:16.800244",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:16.920083",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:16.976708",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:17.027859",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:17.194089",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:21.125682",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:21.232169",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:21.411343",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:21.481499",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:21.561048",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:21.723184",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:31.499371",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:31.572183",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:31.739552",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:31.824174",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:31.885169",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:32.027275",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:45.671175",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:45.723813",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:45.848976",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:45.915329",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:45.983540",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:46.129076",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:55.780275",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:55.803466",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:56.119984",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:56.296201",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:56.496979",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:16:56.699850",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:00.345856",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:00.410326",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:00.707865",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:00.793256",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:00.856702",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:01.008571",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:11.525088",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:11.714053",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:12.063176",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:12.179551",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:12.276380",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:12.519669",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:17.974048",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:18.777160",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:19.085416",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:19.171974",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:19.247951",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:19.462626",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:28.419583",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:28.457983",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:28.590391",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:28.678251",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:28.707761",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:28.768205",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:32.723884",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:32.814611",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:34.740218",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:34.977952",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:35.045500",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:35.203060",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:44.107549",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:44.157000",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:44.336693",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:44.390620",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:44.443813",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:44.551637",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:50.527340",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:50.584004",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:50.832557",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:50.940752",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:51.033060",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:17:52.462298",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:00.553823",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:00.575943",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:00.621720",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:00.644835",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:00.668605",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:00.745620",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:06.425397",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:06.492737",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:06.659223",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:06.726008",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:06.794075",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:06.944662",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:15.786457",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:15.964342",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:17.157520",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:17.216449",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:17.279239",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:17.429892",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:23.054333",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:23.145348",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:23.314104",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:23.414540",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:23.511455",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:23.816528",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:42.972551",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:43.075878",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:43.267837",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:43.345419",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:43.412059",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:18:43.588712",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:19:31.731329",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:19:31.808643",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:19:31.935124",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:19:32.096029",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:19:32.257176",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:19:32.336791",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:19:32.465363",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:19:32.519683",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:19:32.560091",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:19:32.688916",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:19:38.798581",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:19:38.973916",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:19:39.087547",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:19:39.189730",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:19:39.342782",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:19:39.473715",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:44:51.248543",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:44:51.365919",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:44:51.673024",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:44:51.723724",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:44:51.778121",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:44:51.940273",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:45:10.245241",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:45:10.307154",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:45:10.465014",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:45:10.519919",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:45:10.579347",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:45:10.745805",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:54:55.407662",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:54:55.463282",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:54:55.575358",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:54:55.638075",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:54:55.692767",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:54:55.801261",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:54:56.183696",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:54:56.253296",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:54:56.374663",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:54:56.429687",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:54:56.492984",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:54:56.601294",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:55:04.403278",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:55:04.479225",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:55:04.910522",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:55:05.199557",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:55:05.344693",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:55:05.530642",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:58:28.898747",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:58:28.955116",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:58:29.073119",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:58:29.143883",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:58:29.199785",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:58:29.334347",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:58:30.716234",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:58:30.775589",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:58:30.877612",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:58:30.933889",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:58:30.989980",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:58:31.089727",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:58:31.543870",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:58:31.625278",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:58:31.736222",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:58:31.791707",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T16:58:31.862136",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T16:58:31.987121",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:10:58.558197",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:10:58.621526",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:10:58.769986",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:10:58.831254",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T17:10:58.897319",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:10:59.021059",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:30:10.506710",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:30:10.573142",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:30:10.682588",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:30:10.737434",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T17:30:10.790678",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:30:10.906211",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:30:12.229887",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:30:12.283022",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:30:12.421287",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:30:12.477182",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T17:30:12.530880",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:30:12.640485",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:30:13.113954",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:30:13.171149",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:30:13.299602",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:30:13.363544",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T17:30:13.451257",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:30:13.557577",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:46:10.977396",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:46:11.034200",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:46:11.152891",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:46:11.213542",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T17:46:11.274034",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T17:46:11.402537",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:15:47.150548",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:15:47.199086",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:15:47.309762",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:15:47.366092",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T18:15:47.416511",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:15:47.533406",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:15:48.884385",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:15:48.948267",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:15:49.057395",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:15:49.150225",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T18:15:49.215940",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:15:49.341428",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:15:49.853554",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:15:49.916719",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:15:50.048264",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:15:50.108392",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T18:15:50.169237",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:15:50.291266",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:32:30.363661",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:32:30.424485",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:32:30.571108",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:32:30.649652",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T18:32:30.719210",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:32:30.824357",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:44:59.974804",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:45:00.145225",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:45:02.043895",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:45:02.094529",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T18:45:02.152596",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:45:02.287224",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:45:02.341683",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:45:02.490470",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:45:02.546940",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T18:45:02.634707",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:45:02.762053",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:45:03.229373",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:45:03.320840",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:45:03.440400",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:45:03.503235",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T18:45:03.574741",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:45:03.700746",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:45:21.319245",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:45:21.379527",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:45:21.496015",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:45:21.581620",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T18:45:21.643502",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T18:45:21.752956",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:03:57.980513",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:03:58.030408",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:03:58.152150",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:03:58.207435",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T19:03:58.260531",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:03:58.366495",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:03:58.383915",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:03:58.434406",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:03:58.553180",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:03:58.607006",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T19:03:58.673134",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:03:58.773227",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:03:59.320557",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:03:59.387422",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:03:59.529701",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:03:59.622630",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T19:03:59.682561",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:03:59.836581",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:13:59.874815",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:13:59.925696",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:14:00.087018",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:14:00.165224",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T19:14:00.225295",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:14:00.358545",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:16:48.160799",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:16:48.283912",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:16:48.479222",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:16:48.613970",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:16:48.773378",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T19:16:48.950951",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:16:49.074973",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T19:16:49.260887",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:16:49.514021",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:16:49.522286",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:16:49.654172",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:16:49.895957",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:16:49.954151",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T19:16:50.023822",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:16:50.146089",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:34:28.333066",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:34:28.391511",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:34:28.499418",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:34:28.553765",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T19:34:28.614266",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  },
+  {
+    "timestamp": "2025-09-23T19:34:28.714802",
+    "message": "\ud83d\udcc8 RR: Near daily high at $4.86 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T20:06:49.416003",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T20:06:49.481107",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T20:06:49.699652",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T20:06:49.820227",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T20:06:49.834208",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T20:06:49.906800",
+    "message": "\ud83d\udcc8 MSFT: Near daily high at $509.62 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T20:06:50.364506",
+    "message": "\ud83d\udcc8 JPM: Near daily high at $312.75 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T20:06:50.541268",
+    "message": "\ud83d\udcca OPEN: High volume 2,157,190.0 shares"
+  },
+  {
+    "timestamp": "2025-09-23T20:06:50.546786",
+    "message": "\ud83d\udcc8 AAPL: Near daily high at $254.53 (Overbought!)"
+  },
+  {
+    "timestamp": "2025-09-23T20:06:50.666198",
+    "message": "\ud83d\udcc9 PATH: Near daily low at $12.52 (Oversold!)"
+  }
+] }
+]
