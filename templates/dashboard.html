@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Stock Monitor</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            min-height: 100vh;
+        }
+        
+        .header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem 2rem;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header h1 {
+            color: #2c3e50;
+            font-size: 2rem;
+            font-weight: 700;
+        }
+        
+        .status-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 0.5rem;
+        }
+        
+        .status {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .status-indicator {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #e74c3c;
+            animation: pulse 2s infinite;
+        }
+        
+        .status-indicator.active {
+            background: #27ae60;
+        }
+        
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+        
+        .controls {
+            display: flex;
+            gap: 1rem;
+        }
+        
+        .btn {
+            padding: 0.5rem 1rem;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary {
+            background: #3498db;
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background: #2980b9;
+            transform: translateY(-2px);
+        }
+        
+        .btn-danger {
+            background: #e74c3c;
+            color: white;
+        }
+        
+        .btn-danger:hover {
+            background: #c0392b;
+            transform: translateY(-2px);
+        }
+        
+        .btn-success {
+            background: #27ae60;
+            color: white;
+        }
+        
+        .btn-success:hover {
+            background: #229954;
+            transform: translateY(-2px);
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .discovered-stocks, .options-opportunities {
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        
+        .discovered-stock-item, .options-opportunity-item {
+            background: #2c3e50;
+            border: 1px solid #34495e;
+            border-radius: 8px;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            transition: all 0.3s ease;
+        }
+        
+        .discovered-stock-item:hover, .options-opportunity-item:hover {
+            background: #34495e;
+            border-color: #3498db;
+        }
+        
+        .stock-ticker {
+            font-weight: bold;
+            color: #3498db;
+            font-size: 1.2rem;
+        }
+        
+        .stock-recommendation {
+            font-weight: bold;
+            margin: 0.5rem 0;
+        }
+        
+        .stock-recommendation.buy {
+            color: #27ae60;
+        }
+        
+        .stock-recommendation.sell {
+            color: #e74c3c;
+        }
+        
+        .stock-recommendation.hold {
+            color: #f39c12;
+        }
+        
+        .stock-confidence {
+            color: #95a5a6;
+            font-size: 0.9rem;
+        }
+        
+        .options-strategy {
+            font-weight: bold;
+            color: #9b59b6;
+            margin-bottom: 0.5rem;
+        }
+        
+        .options-type {
+            background: #34495e;
+            color: #ecf0f1;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-right: 0.5rem;
+        }
+        
+        .options-confidence {
+            color: #f39c12;
+            font-weight: bold;
+        }
+        
+        .options-risk {
+            margin-top: 0.5rem;
+        }
+        
+        .risk-high {
+            color: #e74c3c;
+        }
+        
+        .risk-medium {
+            color: #f39c12;
+        }
+        
+        .risk-low {
+            color: #27ae60;
+        }
+        
+        .options-details {
+            margin: 1rem 0;
+            padding: 0.5rem;
+            background: #34495e;
+            border-radius: 6px;
+        }
+        
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.5rem;
+            flex-wrap: wrap;
+        }
+        
+        .detail-label {
+            color: #95a5a6;
+            font-size: 0.85rem;
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+        
+        .strike-price {
+            color: #3498db;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        
+        .expiration {
+            color: #e67e22;
+            font-weight: bold;
+        }
+        
+        .days-to-exp {
+            color: #f39c12;
+            font-weight: bold;
+        }
+        
+        .max-profit {
+            color: #27ae60;
+            font-weight: bold;
+        }
+        
+        .max-loss {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        
+        .time-decay.positive {
+            color: #27ae60;
+            font-weight: bold;
+        }
+        
+        .time-decay.negative {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        
+        .strategy-description {
+            margin-top: 0.5rem;
+            padding: 0.5rem;
+            background: #2c3e50;
+            border-radius: 4px;
+            color: #ecf0f1;
+            font-style: italic;
+            font-size: 0.9rem;
+        }
+        
+        .options-details-compact {
+            margin: 0.5rem 0;
+            padding: 0.3rem;
+            background: #34495e;
+            border-radius: 4px;
+        }
+        
+        .detail-row-compact {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.2rem;
+            font-size: 0.8rem;
+        }
+        
+        .detail-label-compact {
+            color: #95a5a6;
+            font-weight: bold;
+        }
+        
+        .strike-price-compact {
+            color: #3498db;
+            font-weight: bold;
+        }
+        
+        .expiration-compact {
+            color: #e67e22;
+            font-weight: bold;
+        }
+        
+        .days-to-exp-compact {
+            color: #f39c12;
+            font-weight: bold;
+        }
+        
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .card h2 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .stock-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+        }
+        
+        .stock-card {
+            background: white;
+            border-radius: 8px;
+            padding: 1rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            border-left: 4px solid #3498db;
+        }
+        
+        .stock-card:hover {
+            transform: translateY(-4px);
+        }
+        
+        .stock-card.buy {
+            border-left-color: #27ae60;
+        }
+        
+        .stock-card.sell {
+            border-left-color: #e74c3c;
+        }
+        
+        .stock-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.5rem;
+        }
+        
+        .stock-ticker {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #2c3e50;
+        }
+        
+        .stock-price {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+        
+        .stock-change {
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+        
+        .stock-change.positive {
+            color: #27ae60;
+        }
+        
+        .stock-change.negative {
+            color: #e74c3c;
+        }
+        
+        .recommendation {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            margin: 0.5rem 0;
+        }
+        
+        .recommendation.buy {
+            background: #d5f4e6;
+            color: #27ae60;
+        }
+        
+        .recommendation.sell {
+            background: #fadbd8;
+            color: #e74c3c;
+        }
+        
+        .recommendation.hold {
+            background: #f8f9fa;
+            color: #6c757d;
+        }
+        
+        .confidence {
+            font-size: 0.8rem;
+            color: #7f8c8d;
+            margin-bottom: 0.5rem;
+        }
+        
+        .indicators {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.5rem;
+            font-size: 0.8rem;
+        }
+        
+        .indicator {
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .indicator-label {
+            color: #7f8c8d;
+        }
+        
+        .indicator-value {
+            font-weight: 600;
+        }
+        
+        .options-section {
+            margin-top: 0.75rem;
+            padding: 0.75rem;
+            background: rgba(52, 152, 219, 0.1);
+            border-radius: 6px;
+            border-left: 3px solid #3498db;
+        }
+        
+        .options-header {
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+        
+        .strategy-name {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #e74c3c;
+            margin-bottom: 0.25rem;
+        }
+        
+        .strategy-type {
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: #27ae60;
+            margin-bottom: 0.25rem;
+        }
+        
+        .strategy-desc {
+            font-size: 0.75rem;
+            color: #34495e;
+            margin-bottom: 0.5rem;
+            line-height: 1.3;
+        }
+        
+        .strategy-details {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .risk-level {
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 0.2rem 0.4rem;
+            border-radius: 12px;
+        }
+        
+        .risk-level.low {
+            background: #d5f4e6;
+            color: #27ae60;
+        }
+        
+        .risk-level.medium {
+            background: #fef9e7;
+            color: #f39c12;
+        }
+        
+        .risk-level.high {
+            background: #fadbd8;
+            color: #e74c3c;
+        }
+        
+        .days-to-exp {
+            font-size: 0.7rem;
+            color: #7f8c8d;
+            font-weight: 600;
+        }
+        
+        .options-info {
+            font-size: 0.75rem;
+            color: #34495e;
+            margin-bottom: 0.25rem;
+        }
+        
+        .alerts {
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        
+        .alert {
+            background: white;
+            border-radius: 6px;
+            padding: 1rem;
+            margin-bottom: 0.5rem;
+            border-left: 4px solid #3498db;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        .alert.buy {
+            border-left-color: #27ae60;
+        }
+        
+        .alert.sell {
+            border-left-color: #e74c3c;
+        }
+        
+        .alert-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.5rem;
+        }
+        
+        .alert-ticker {
+            font-weight: 700;
+            color: #2c3e50;
+        }
+        
+        .alert-time {
+            font-size: 0.8rem;
+            color: #7f8c8d;
+        }
+        
+        .alert-reasons {
+            font-size: 0.9rem;
+            color: #34495e;
+        }
+        
+        .loading {
+            text-align: center;
+            padding: 2rem;
+            color: #7f8c8d;
+        }
+        
+        .spinner {
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #3498db;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 1rem;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .stock-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .header {
+                padding: 1rem;
+            }
+            
+            .container {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🚀 Real-Time Stock Monitor</h1>
+        <div class="status-bar">
+            <div class="status">
+                <div class="status-indicator" id="statusIndicator"></div>
+                <span id="statusText">Monitoring Stopped</span>
+                <span id="lastUpdate">Last update: Never</span>
+            </div>
+            <div class="controls">
+                <button class="btn btn-success" onclick="startMonitoring()">Start Monitoring</button>
+                <button class="btn btn-danger" onclick="stopMonitoring()">Stop Monitoring</button>
+                <button class="btn btn-primary" onclick="manualScan()">Manual Scan</button>
+                <button class="btn btn-primary" onclick="discoverStocks()">Discover Stocks</button>
+                <button class="btn btn-primary" onclick="scanWithDiscovery()">Scan + Discover</button>
+                <button class="btn btn-primary" onclick="getOptionsOpportunities()">Options Opportunities</button>
+                <button class="btn btn-success" onclick="discoverFreshOptions()">Discover Fresh Options</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="container">
+        <div class="grid">
+            <div class="card">
+                <h2>📊 Stock Analysis</h2>
+                <div id="stockGrid" class="stock-grid">
+                    <div class="loading">
+                        <div class="spinner"></div>
+                        <p>Loading stock data...</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h2>🚨 Alerts</h2>
+                <div id="alertsContainer" class="alerts">
+                    <div class="loading">
+                        <p>No alerts yet. Start monitoring to see real-time alerts.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h2>🆕 Discovered Stocks</h2>
+                <div id="discoveredStocks" class="discovered-stocks">
+                    <div class="loading">
+                        <p>No discovered stocks yet. Click "Discover Fresh Options" to find new opportunities.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h2>🎯 Options Opportunities</h2>
+                <div id="optionsOpportunities" class="options-opportunities">
+                    <div class="loading">
+                        <p>No options opportunities yet. Click "Discover Fresh Options" to find trading opportunities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        let monitoringInterval;
+        let dataInterval;
+        
+        function updateStatus(isActive) {
+            const indicator = document.getElementById('statusIndicator');
+            const statusText = document.getElementById('statusText');
+            
+            if (isActive) {
+                indicator.classList.add('active');
+                statusText.textContent = 'Monitoring Active';
+            } else {
+                indicator.classList.remove('active');
+                statusText.textContent = 'Monitoring Stopped';
+            }
+        }
+        
+        function updateLastUpdate() {
+            const lastUpdate = document.getElementById('lastUpdate');
+            lastUpdate.textContent = `Last update: ${new Date().toLocaleTimeString()}`;
+        }
+        
+        function renderStockCard(stock) {
+            const changeClass = stock.change >= 0 ? 'positive' : 'negative';
+            const changeSymbol = stock.change >= 0 ? '+' : '';
+            const recClass = stock.signals.recommendation.toLowerCase().replace('strong ', '');
+            
+            // Options section
+            let optionsSection = '';
+            if (stock.options && stock.options_strategies && stock.options_strategies.length > 0) {
+                const topStrategy = stock.options_strategies[0];
+                const strikePrice = topStrategy.recommended_strike || 'N/A';
+                const expiration = topStrategy.expiration || 'N/A';
+                const daysToExp = topStrategy.days_to_exp || 'N/A';
+                
+                optionsSection = `
+                    <div class="options-section">
+                        <div class="options-header">🎯 Options Strategy</div>
+                        <div class="strategy-name">${topStrategy.strategy}</div>
+                        <div class="strategy-type">${topStrategy.type.toUpperCase()}</div>
+                        <div class="options-details-compact">
+                            <div class="detail-row-compact">
+                                <span class="detail-label-compact">Strike:</span>
+                                <span class="strike-price-compact">$${typeof strikePrice === 'number' ? strikePrice.toFixed(2) : strikePrice}</span>
+                            </div>
+                            <div class="detail-row-compact">
+                                <span class="detail-label-compact">Exp:</span>
+                                <span class="expiration-compact">${expiration}</span>
+                            </div>
+                            <div class="detail-row-compact">
+                                <span class="detail-label-compact">Days:</span>
+                                <span class="days-to-exp-compact">${daysToExp}D</span>
+                            </div>
+                            <div class="detail-row-compact">
+                                <span class="detail-label-compact">Risk:</span>
+                                <span class="risk-level ${topStrategy.risk_level}">${topStrategy.risk_level.toUpperCase()}</span>
+                            </div>
+                        </div>
+                        <div class="strategy-desc">${topStrategy.description}</div>
+                    </div>
+                `;
+            } else if (stock.options) {
+                optionsSection = `
+                    <div class="options-section">
+                        <div class="options-header">📊 Options Available</div>
+                        <div class="options-info">Exp: ${stock.options.expiration}</div>
+                        <div class="options-info">Call: $${stock.options.atm_call_price?.toFixed(2) || 'N/A'}</div>
+                        <div class="options-info">Put: $${stock.options.atm_put_price?.toFixed(2) || 'N/A'}</div>
+                    </div>
+                `;
+            }
+            
+            return `
+                <div class="stock-card ${recClass}">
+                    <div class="stock-header">
+                        <div class="stock-ticker">${stock.ticker}</div>
+                        <div class="stock-price">$${stock.price.toFixed(2)}</div>
+                    </div>
+                    <div class="stock-change ${changeClass}">
+                        ${changeSymbol}${stock.change.toFixed(2)}%
+                    </div>
+                    <div class="recommendation ${recClass}">
+                        ${stock.signals.recommendation}
+                    </div>
+                    <div class="confidence">
+                        Confidence: ${(stock.signals.confidence * 100).toFixed(0)}%
+                    </div>
+                    <div class="indicators">
+                        <div class="indicator">
+                            <span class="indicator-label">RSI:</span>
+                            <span class="indicator-value">${stock.technicals.rsi.toFixed(1)}</span>
+                        </div>
+                        <div class="indicator">
+                            <span class="indicator-label">Volume:</span>
+                            <span class="indicator-value">${stock.technicals.volume_ratio.toFixed(1)}x</span>
+                        </div>
+                        <div class="indicator">
+                            <span class="indicator-label">Momentum:</span>
+                            <span class="indicator-value">${(stock.technicals.momentum_5d * 100).toFixed(1)}%</span>
+                        </div>
+                        <div class="indicator">
+                            <span class="indicator-label">Sentiment:</span>
+                            <span class="indicator-value">${(stock.sentiment.sentiment * 100).toFixed(0)}%</span>
+                        </div>
+                    </div>
+                    ${optionsSection}
+                </div>
+            `;
+        }
+        
+        function renderAlert(alert) {
+            const recClass = alert.recommendation.toLowerCase().replace('strong ', '');
+            const time = new Date(alert.timestamp).toLocaleTimeString();
+            
+            return `
+                <div class="alert ${recClass}">
+                    <div class="alert-header">
+                        <div class="alert-ticker">${alert.ticker}</div>
+                        <div class="alert-time">${time}</div>
+                    </div>
+                    <div class="recommendation ${recClass}">
+                        ${alert.recommendation} (${(alert.confidence * 100).toFixed(0)}%)
+                    </div>
+                    <div class="alert-reasons">
+                        ${alert.reasons.join(', ')}
+                    </div>
+                </div>
+            `;
+        }
+        
+        function updateStockGrid(data) {
+            const stockGrid = document.getElementById('stockGrid');
+            
+            if (!data || Object.keys(data).length === 0) {
+                stockGrid.innerHTML = '<div class="loading"><p>No data available</p></div>';
+                return;
+            }
+            
+            const stockCards = Object.values(data).map(renderStockCard).join('');
+            stockGrid.innerHTML = stockCards;
+        }
+        
+        function updateAlerts(alerts) {
+            const alertsContainer = document.getElementById('alertsContainer');
+            
+            if (!alerts || alerts.length === 0) {
+                alertsContainer.innerHTML = '<div class="loading"><p>No alerts yet</p></div>';
+                return;
+            }
+            
+            const alertCards = alerts.slice(-10).reverse().map(renderAlert).join('');
+            alertsContainer.innerHTML = alertCards;
+        }
+        
+        async function fetchData() {
+            try {
+                const response = await fetch('/api/data');
+                const data = await response.json();
+                window.currentStockData = data; // Store globally for discovery functions
+                updateStockGrid(data);
+                updateLastUpdate();
+            } catch (error) {
+                console.error('Error fetching data:', error);
+            }
+        }
+        
+        async function fetchAlerts() {
+            try {
+                const response = await fetch('/api/alerts');
+                const alerts = await response.json();
+                updateAlerts(alerts);
+            } catch (error) {
+                console.error('Error fetching alerts:', error);
+            }
+        }
+        
+        async function startMonitoring() {
+            try {
+                await fetch('/api/start');
+                updateStatus(true);
+                
+                // Start data refresh
+                dataInterval = setInterval(() => {
+                    fetchData();
+                    fetchAlerts();
+                }, 10000); // Update every 10 seconds
+                
+                // Initial fetch
+                fetchData();
+                fetchAlerts();
+            } catch (error) {
+                console.error('Error starting monitoring:', error);
+            }
+        }
+        
+        async function stopMonitoring() {
+            try {
+                await fetch('/api/stop');
+                updateStatus(false);
+                
+                if (dataInterval) {
+                    clearInterval(dataInterval);
+                }
+            } catch (error) {
+                console.error('Error stopping monitoring:', error);
+            }
+        }
+        
+        async function manualScan() {
+            try {
+                await fetch('/api/scan');
+                fetchData();
+                fetchAlerts();
+                updateLastUpdate();
+            } catch (error) {
+                console.error('Error running manual scan:', error);
+            }
+        }
+        
+        async function discoverStocks() {
+            try {
+                const response = await fetch('/api/discover');
+                const result = await response.json();
+                console.log('Discovery result:', result);
+                
+                if (result.discovered && result.discovered.length > 0) {
+                    alert(`🎯 Discovered ${result.discovered.length} high-confidence stocks: ${result.discovered.join(', ')}`);
+                } else {
+                    alert('No new high-confidence stocks discovered at this time.');
+                }
+                
+                fetchData();
+                fetchAlerts();
+                updateLastUpdate();
+            } catch (error) {
+                console.error('Error discovering stocks:', error);
+            }
+        }
+        
+        async function scanWithDiscovery() {
+            try {
+                await fetch('/api/scan-with-discovery');
+                fetchData();
+                fetchAlerts();
+                updateLastUpdate();
+            } catch (error) {
+                console.error('Error running scan with discovery:', error);
+            }
+        }
+        
+        async function getOptionsOpportunities() {
+            try {
+                const response = await fetch('/api/options-opportunities');
+                const opportunities = await response.json();
+                
+                // Update the options opportunities section
+                updateOptionsOpportunities(opportunities);
+                
+                if (opportunities && opportunities.length > 0) {
+                    alert(`🎯 Found ${opportunities.length} Options Opportunities!\n\nCheck the "Options Opportunities" section below for details.`);
+                } else {
+                    alert('No high-confidence options opportunities found at this time.');
+                }
+            } catch (error) {
+                console.error('Error getting options opportunities:', error);
+            }
+        }
+        
+        async function discoverFreshOptions() {
+            try {
+                const response = await fetch('/api/discover-options');
+                const result = await response.json();
+                
+                if (result.success) {
+                    // Update discovered stocks section
+                    updateDiscoveredStocks(result);
+                    
+                    // Update options opportunities section
+                    updateOptionsOpportunities(result.opportunities || []);
+                    
+                    // Show success message
+                    alert(`🚀 Discovery Complete!\n\nTotal Discovered Stocks: ${result.total_discovered}\nHigh-Confidence Opportunities: ${result.opportunities ? result.opportunities.length : 0}\n\nCheck the dashboard sections below for details!`);
+                } else {
+                    alert('No fresh options opportunities found. Try running "Discover Stocks" first to find new high-confidence plays.');
+                }
+            } catch (error) {
+                console.error('Error discovering fresh options:', error);
+                alert('Error discovering fresh options. Please try again.');
+            }
+        }
+        
+        function updateDiscoveredStocks(result) {
+            const container = document.getElementById('discoveredStocks');
+            
+            if (result.total_discovered > 0) {
+                let html = `<h3>🎯 ${result.total_discovered} New Stocks Discovered</h3>`;
+                
+                // Get discovered stocks from the data
+                const discoveredStocks = [];
+                for (const [ticker, data] of Object.entries(window.currentStockData || {})) {
+                    if (data.is_discovered) {
+                        discoveredStocks.push({ ticker, ...data });
+                    }
+                }
+                
+                discoveredStocks.forEach(stock => {
+                    const recClass = stock.signals?.recommendation?.toLowerCase().replace('strong ', '') || 'hold';
+                    html += `
+                        <div class="discovered-stock-item">
+                            <div class="stock-ticker">${stock.ticker}</div>
+                            <div class="stock-recommendation ${recClass}">${stock.signals?.recommendation || 'HOLD'}</div>
+                            <div class="stock-confidence">Confidence: ${((stock.signals?.confidence || 0) * 100).toFixed(0)}%</div>
+                            <div class="stock-confidence">Price: $${(stock.price || 0).toFixed(2)}</div>
+                        </div>
+                    `;
+                });
+                
+                container.innerHTML = html;
+            } else {
+                container.innerHTML = '<p>No new stocks discovered yet. Click "Discover Fresh Options" to find new opportunities.</p>';
+            }
+        }
+        
+        function updateOptionsOpportunities(opportunities) {
+            const container = document.getElementById('optionsOpportunities');
+            
+            if (opportunities && opportunities.length > 0) {
+                let html = `<h3>🎯 ${opportunities.length} Options Opportunities</h3>`;
+                
+                opportunities.slice(0, 10).forEach(opp => {
+                    const riskClass = opp.strategy.risk_level.toLowerCase();
+                    const daysToExp = opp.strategy.days_to_exp || 'N/A';
+                    const expiration = opp.strategy.expiration || 'N/A';
+                    const strikePrice = opp.strategy.recommended_strike || 'N/A';
+                    
+                    html += `
+                        <div class="options-opportunity-item">
+                            <div class="stock-ticker">${opp.ticker} - $${opp.stock_price.toFixed(2)}</div>
+                            <div class="options-strategy">${opp.strategy.strategy}</div>
+                            <div class="options-details">
+                                <div class="detail-row">
+                                    <span class="detail-label">Type:</span>
+                                    <span class="options-type">${opp.strategy.type.toUpperCase()}</span>
+                                    <span class="detail-label">Confidence:</span>
+                                    <span class="options-confidence">${(opp.strategy.confidence * 100).toFixed(0)}%</span>
+                                </div>
+                                <div class="detail-row">
+                                    <span class="detail-label">Strike Price:</span>
+                                    <span class="strike-price">$${typeof strikePrice === 'number' ? strikePrice.toFixed(2) : strikePrice}</span>
+                                    <span class="detail-label">Expiration:</span>
+                                    <span class="expiration">${expiration}</span>
+                                </div>
+                                <div class="detail-row">
+                                    <span class="detail-label">Days to Exp:</span>
+                                    <span class="days-to-exp">${daysToExp} days</span>
+                                    <span class="detail-label">Risk:</span>
+                                    <span class="options-risk risk-${riskClass}">${opp.strategy.risk_level.toUpperCase()}</span>
+                                </div>
+                                <div class="detail-row">
+                                    <span class="detail-label">Max Profit:</span>
+                                    <span class="max-profit">${opp.strategy.max_profit}</span>
+                                    <span class="detail-label">Max Loss:</span>
+                                    <span class="max-loss">${opp.strategy.max_loss}</span>
+                                </div>
+                                <div class="detail-row">
+                                    <span class="detail-label">Time Decay:</span>
+                                    <span class="time-decay ${opp.strategy.time_decay === 'positive' ? 'positive' : 'negative'}">${opp.strategy.time_decay.toUpperCase()}</span>
+                                </div>
+                            </div>
+                            <div class="strategy-description">${opp.strategy.description}</div>
+                        </div>
+                    `;
+                });
+                
+                container.innerHTML = html;
+            } else {
+                container.innerHTML = '<p>No options opportunities found yet. Click "Discover Fresh Options" to find trading opportunities.</p>';
+            }
+        }
+        
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            fetchData();
+            fetchAlerts();
+        });
+    </script>
+</body>
+</html>

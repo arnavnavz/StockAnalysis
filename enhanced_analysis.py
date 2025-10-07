@@ -133,7 +133,7 @@ def get_enhanced_analysis():
     print()
     
     # Your stocks to analyze
-    your_stocks = ['AAPL', 'RR', 'GOOGL', 'JPM', 'OPEN', 'PATH', 'AMZN']
+    your_stocks = ['PLTR', 'SOFI', 'HOOD', 'RBLX', 'COIN', 'MSTR', 'RIOT', 'C3AI', 'SNOW', 'CRWD']
     
     print(f"📊 Analyzing {len(your_stocks)} stocks with enhanced technical indicators...")
     print("Including MACD, Bollinger Bands, Stochastic, and Volume Analysis!")
